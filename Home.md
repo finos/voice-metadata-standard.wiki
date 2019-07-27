@@ -10,7 +10,6 @@ consume data from any voice provider.
 # Group Information
 
 - [Minutes of the Call Metadata Standardization WG](Minutes_of_the_Call_Metadata_Standardization_WG)
-- [Tasks of the Call Metadata Standardization WG](Tasks_of_the_Call_Metadata_Standardization_WG)
 - **Mailing list:** <voice-call-metadata-standardization@finos.org> ([web archive](https://groups.google.com/a/finos.org/forum/#!forum/voice-call-metadata-standardization))
 
 # Participation Requirements
