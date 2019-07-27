@@ -14,7 +14,7 @@ consume data from any voice provider.
 
 ## Participation Requirements
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) file.
+Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/master/CONTRIBUTING.md) file.
 
 ## The Team
 
