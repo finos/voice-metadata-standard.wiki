@@ -1,22 +1,22 @@
 # Call Metadata Standardization Working Group
 
-# Working Group Charter
+## Working Group Charter
 
 The group will define an agreed upon format for call metadata. This includes
 call details, voice recordings, and transcribed voice. The goal being that
 producers and consumers can design to one interface and always be able to
 consume data from any voice provider.
 
-# Group Information
+## Group Information
 
 - [Minutes of the Call Metadata Standardization WG](Minutes_of_the_Call_Metadata_Standardization_WG)
 - **Mailing list:** <voice-call-metadata-standardization@finos.org> ([web archive](https://groups.google.com/a/finos.org/forum/#!forum/voice-call-metadata-standardization))
 
-# Participation Requirements
+## Participation Requirements
 
-\<list any participation requirements here\>
+Read [CONTRIBUTING.md](CONTRIBUTING.md) file.
 
-# The Team
+## The Team
 
 |Name|Role|Notes|
 |--- |--- |--- |
