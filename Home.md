@@ -1,6 +1,6 @@
 # Call Metadata Standardization Working Group
 
-![FINOS](finos.png)
+<img align="right" width="40%" src="https://www.finos.org/hubfs/FINOS/finos-logo/FINOS_Icon_Wordmark_Name_RGB_horizontal.png">
 
 ## Working Group Charter
 
@@ -9,25 +9,8 @@ call details, voice recordings, and transcribed voice. The goal being that
 producers and consumers can design to one interface and always be able to
 consume data from any voice provider.
 
-## Group Information
-
-- [Minutes of the Call Metadata Standardization WG](Meeting-Minutes)
-- **Mailing list:** <voice-call-metadata-standardization@finos.org> ([web archive](https://groups.google.com/a/finos.org/forum/#!forum/voice-call-metadata-standardization))
+The Working Group was approved by the board on 2018-02-28.
 
 ## Participation Requirements
 
 Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/master/CONTRIBUTING.md) file.
-
-## The Team
-
-|Name|Role|Notes|
-|--- |--- |--- |
-|Vitor Espindola|Chair||
-|William Soler|Participant||
-|Leo Papadopoulos|Participant||
-|Zeno Lee|Participant||
-|Justin Peterson|Participant||
-|Mark Erdtmann|Participant||
-|Tom Schady|Participant||
-
-The Working Group was approved by the board on 2018-02-28.
