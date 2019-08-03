@@ -13,14 +13,14 @@
 
 ## Meeting Notes
 
-- [2019-06-17](meeting-minutes/meeting-minutes-2019-06-17)
-- [2019-05-21](meeting-minutes/meeting-minutes-2019-05-21)
-- [2019-04-15](meeting-minutes/meeting-minutes-2019-04-15)
-- [2019-03-18](meeting-minutes/meeting-minutes-2019-03-18)
-- [2019-02-19](meeting-minutes/meeting-minutes-2019-02-19)
-- [2019-01-21](meeting-minutes/meeting-minutes-2019-01-21)
-- [2018-11-19](meeting-minutes/meeting-minutes-2018-11-19)
-- [2018-10-15](meeting-minutes/meeting-minutes-2018-10-15)
+- [2019-06-17](meeting-minutes-2019-06-17)
+- [2019-05-21](meeting-minutes-2019-05-21)
+- [2019-04-15](meeting-minutes-2019-04-15)
+- [2019-03-18](meeting-minutes-2019-03-18)
+- [2019-02-19](meeting-minutes-2019-02-19)
+- [2019-01-21](meeting-minutes-2019-01-21)
+- [2018-11-19](meeting-minutes-2018-11-19)
+- [2018-10-15](meeting-minutes-2018-10-15)
 
 ## Useful links
 
