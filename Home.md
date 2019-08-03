@@ -1,5 +1,7 @@
 # Call Metadata Standardization Working Group
 
+![FINOS](finos.png)
+
 ## Working Group Charter
 
 The group will define an agreed upon format for call metadata. This includes
