@@ -67,7 +67,7 @@ N/A
     Zeno introduced himself and the trader API: 
 
 
-    ![trader API](meeting-minutes-2018-10-15-traderapi.png)
+    ![trader API](meeting-minutes/meeting-minutes-2018-10-15-traderapi.png)
 
 
     Goal of this group is to make sure everyone is OK with this. 
