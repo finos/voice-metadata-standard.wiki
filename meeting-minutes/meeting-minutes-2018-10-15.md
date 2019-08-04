@@ -87,13 +87,12 @@ N/A
 
 # Decisions Made
 
-- Documentation will be in GitHub
-- This mailing list will be used for group
-  communications: voice-call-metadata-standardization@finos.org
-- Use GitHub processes (i.e.: pull requests) for collaborating.
+- [x] Documentation will be in GitHub
+- [x] This mailing list will be used for group   communications: voice-call-metadata-standardization@finos.org
+- [x] Use GitHub processes (i.e.: pull requests) for collaborating.
 
 # Action Items
 
-- Leo Papadopoulos to assure Cloud9 puts out a draft specification before the next meeting.
-- Everyone. Sign up to the WG mailing list: https://groups.google.com/a/finos.org/forum/\#!forum/voice-call-metadata-standardization
-- Leo Papadopoulos to research best way to document the proposed JSON format and field definitions
+- [x] Leo Papadopoulos to assure Cloud9 puts out a draft specification before the next meeting.
+- [x] Everyone. Sign up to the WG mailing list: https://groups.google.com/a/finos.org/forum/\#!forum/voice-call-metadata-standardization
+- [x] Leo Papadopoulos to research best way to document the proposed JSON format and field definitions
