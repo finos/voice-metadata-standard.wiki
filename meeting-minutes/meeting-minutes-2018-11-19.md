@@ -6,7 +6,6 @@
 - [Outstanding Action Items](#outstanding-action-items)
 - [Agenda](#agenda)
 - [Action Items](#action-items)
-  - [Attachments:](#attachments)
 
 # Date/Time
 
@@ -73,15 +72,6 @@
 
 # Action Items
 
-- Leo Papadopoulos and Jim Miller to put together a preliminary spec and an example of how to document it. This is in prep for the next step where we would begin to include the work that Oliver has done.  - Oliver to update the group if he hears back from schema.org on auto-generation of documentation.
-- Leo Papadopoulos to address Rob's comments on concrete timelines.
-- Leo Papadopoulos to look into  ODP-52 - Getting issue details...  STATUS  and what FDC3 WG's are doing. See Maurizio Pillitu comment below.
-
-## Attachments:
-
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[image2018-11-19\_10-17-41.png](attachments/689045553/695664693.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[image2018-11-19\_10-18-16.png](attachments/689045553/695599124.png)
-(image/png)  
+- [x] Leo Papadopoulos and Jim Miller to put together a preliminary spec and an example of how to document it. This is in prep for the next step where we would begin to include the work that Oliver has done.  - Oliver to update the group if he hears back from schema.org on auto-generation of documentation.
+- [x] Leo Papadopoulos to address Rob's comments on concrete timelines.
+- [x] Leo Papadopoulos to look into  ODP-52 - Getting issue details...  STATUS  and what FDC3 WG's are doing. See Maurizio Pillitu comment below.
