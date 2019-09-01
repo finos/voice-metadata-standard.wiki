@@ -19,19 +19,19 @@ Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/mas
 
 ### Who is this standard intended for?
 
-* Recorder providers in general.
-* Mobile recorder providers.
-* Financial turret system providers.
-* Command & Control system providers.
-* General voice solution providers.
-* Applications that consumes data from voice solutions.
-* Users with multiple recording solutions.
+* Recorder providers in general
+* Mobile recorder providers
+* Financial turret system providers
+* Command & Control system providers
+* General voice solution providers
+* Applications that consumes data from voice solutions
+* Users with multiple recording solutions
 
 ### Requirements
 
 * Define a standard that will work with all call types.
 * Attempt to assure the standard would be applicable outside the financial space.
-* Be compliant with market regulations.
+* Be compliant with financial market regulations.
 
 ### Q4 2019/Q1 2020
 
@@ -42,6 +42,6 @@ Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/mas
     * Participants information
     * Device and audio device information
     * System user information
-    * Call trascription
+    * Call transcription
     * Regulations requirements
 - [ ] Start request for comments process for **draft-01**, trying to reach as many as manufacturers and insterest parts as possible.
