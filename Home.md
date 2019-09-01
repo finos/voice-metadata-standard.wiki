@@ -35,7 +35,7 @@ Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/mas
 
 ### Q4 2019/Q1 2020
 
-- [ ] Create a microsite with documentation. use cases and examples
+- [ ] Create a microsite with documentation, use cases and examples
 - [ ] Release a standard draft(**draft-01**) covering the following items:
     * General call information
     * Recording file information
