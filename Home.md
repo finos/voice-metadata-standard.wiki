@@ -14,3 +14,34 @@ The Working Group was approved by the board on 2018-02-28.
 ## Participation Requirements
 
 Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/master/CONTRIBUTING.md) file.
+
+## Roadmap
+
+### Who is this standard intended for?
+
+* Recorder providers in general.
+* Mobile recorder providers.
+* Financial turret system providers.
+* Command & Control system providers.
+* General voice solution providers.
+* Applications that consumes data from voice solutions.
+* Users with multiple recording solutions.
+
+### Requirements
+
+* Define a standard that will work with all call types.
+* Attempt to assure the standard would be applicable outside the financial space.
+* Be compliant with market regulations.
+
+### Q4 2019/Q1 2020
+
+- [ ] Create a microsite with documentation. use cases and examples
+- [ ] Release a standard draft(**draft-01**) covering the following items:
+    * General call information
+    * Recording file information
+    * Participants information
+    * Device and audio device information
+    * System user information
+    * Call trascription
+    * Regulations requirements
+- [ ] Start request for comments process for **draft-01**, trying to reach as many as manufacturers and insterest parts as possible.
