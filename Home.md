@@ -44,4 +44,4 @@ Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/mas
     * System user information
     * Call transcription
     * Regulations requirements
-- [ ] Start request for comments process for **draft-01**, trying to reach as many as manufacturers and insterest parts as possible.
+- [ ] Start request for comments process for **draft-01**, trying to reach as many as manufacturers and interested parts as possible.
