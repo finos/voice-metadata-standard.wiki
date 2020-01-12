@@ -35,13 +35,27 @@ Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/mas
 
 ### Q4 2019/Q1 2020
 
-- [ ] Create a microsite with documentation, use cases and examples
 - [ ] Release a standard draft(**draft-01**) covering the following items:
     * General call information
     * Recording file information
     * Participants information
     * Device and audio device information
     * System user information
+- [ ] Start request for comments process for **draft-01**, trying to reach as many as manufacturers and interested parts as possible.
+
+### Q2 2020
+
+- [ ] Create a microsite with documentation, use cases and examples
+- [ ] Release a standard draft(**draft-02**) covering the following items:
+    * Updates based on **draft-01** RFC
     * Call transcription
     * Regulations requirements
-- [ ] Start request for comments process for **draft-01**, trying to reach as many as manufacturers and interested parts as possible.
+
+### Q3/Q4 2020
+
+- [ ] Release a standard version 1
+- [ ] Work with partners on standard adoption
+
+
+
+
