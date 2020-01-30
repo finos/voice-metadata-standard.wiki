@@ -9,6 +9,10 @@ call details, voice recordings, and transcribed voice. The goal being that
 producers and consumers can design to one interface and always be able to
 consume data from any voice provider.
 
+The group will define an agreed upon format for call metadata. This includes call details, voice recordings, and transcribed voice. The goal being that producers and consumers can design to one interface and always be able to consume data from any voice provider.
+
+Following the integration with the [ComChain](http://www.comchainalliance.org/) team it was agreed to where possible ensure the schema could be extended beyond just Voice Data to allow for wider communication channels to be incorporated. 
+
 The Working Group was approved by the board on 2018-02-28.
 
 ## Participation Requirements
@@ -41,6 +45,7 @@ Read [CONTRIBUTING.md](https://github.com/finos/voice-metadata-standard/blob/mas
     * Participants information
     * Device and audio device information
     * System user information
+- [ ] Align the voice-metadata-standard schema and the [ComChain](http://www.comchainalliance.org/) schema in order to enable data to be linked or "chained" together from different sources and work across multiple communication channels. 
 - [ ] Start request for comments process for **draft-01**, trying to reach as many as manufacturers and interested parts as possible.
 
 ### Q2 2020
